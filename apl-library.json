@@ -1,0 +1,20 @@
+{
+  "name": "arpabo",
+  "package": "arpabo",
+  "version": "1.0.0",
+  "title": "مكتبة arpabo — مكتبة arpabo للغة APL للغة APL",
+  "description": "مكتبة arpabo للغة APL. كلمات عربية للغة APL تلف حزمة arpabo.",
+  "entry": "arpabo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arpabo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arpabo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arpabo"
+}
