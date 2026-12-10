@@ -3,7 +3,7 @@
  "package": "arpabo",
  "version": "1.0.0",
  "title": "مكتبة arpabo للغة APL",
- "description": "مكتبة arpabo للغة APL. كلمات عربية للغة APL تلف حزمة arpabo.",
+ "description": "بناء موديلات لغوية إحصائية بصيغة ARPA بأسماء عربية: كتابة الملف وحساب احتمالات n-gram.",
  "entry": "arpabo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
